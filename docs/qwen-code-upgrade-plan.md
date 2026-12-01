@@ -27,7 +27,7 @@
 
 | 工作流 | 阶段 0 | 阶段 1 | 阶段 2 | 阶段 3 | 投入 |
 |---|---|---|---|---|---|
-| W1 云端与跨设备 | 架构定稿；开发会话同步 | 会话同步上线；远程续聊与审批；App coder 模块 + 推送 | 云端续跑（`/handoff`、`--cloud` / `--teleport`）；云端定时任务；分享与产出物 | 多会话编排（对标 Projects） | 高 |
+| W1 云端与跨设备 | coder.qwen.ai 换 Qwen Code 内核（启动） | 换内核上线；App Coder 入口 + 推送；网页与 App 实时同步 | 云端环境配置；云端定时任务；分享与产出物 | 多会话编排（对标 Projects） | 高 |
 | W2 团队级 PR 自动化 | — | 代码托管 App；托管代码审查 Beta；`/ship` | 托管 PR 跟进；审批策略；CI 集成 | 安全扫描服务 | 中高 |
 | W3 企业治理 | 需求与合规梳理 | 用量与成本 | 组织后台；服务端策略下发；单点登录 | 企业网关；审计与合规 API；数据驻留 | 中 |
 | W4 安全纵深 | daemon 默认鉴权 | macOS 逐命令沙箱；按域名控制出网；注入防护；受保护路径 | 云端凭证隔离 | Windows 原生沙箱 | 中 |
@@ -37,9 +37,9 @@
 
 ## 2. W1 云端托管与跨设备（差距最大）
 
-**产品形态（2026-12-01 确认）**：CLI 是主体；coder.qwen.ai 是 Qwen Code 网页版，用 Qwen Account OAuth 登录后能看到 CLI 的对话记录并继续对话；千问 App 增加 coder 模块，查看和管理云端与 CLI 上的进度。
+**产品形态（2026-12-01 更新）**：CLI 保持纯本地，不同步会话、不做远程控制；coder.qwen.ai 换成 Qwen Code 内核的云端编码 Agent；千问 App 增加 Coder 入口，与网页共享同一份云端会话。
 
-按这个定位，W1 的落地顺序调整为：会话同步 → 远程续聊 → 云端续跑 → 多会话编排。详细设计见 [qwen-code-cli-web-app-plan.md](qwen-code-cli-web-app-plan.md)。下面 W1.1–W1.7 的能力范围不变，落地顺序以该文档为准。
+据此 W1 收窄：W1.1 远程中继、W1.4 本地 ↔ 云端迁移暂不做，CLI 用户通过把分支推到自己的仓库来衔接云端；W1.2、W1.3、W1.5–W1.7 保留。详细方案见 [coder-web-app-plan.md](coder-web-app-plan.md)。
 
 ### 现状基础
 
@@ -399,7 +399,7 @@
 
 ## 12. 资源有限时，先做这 5 件
 
-1. **daemon 默认鉴权 + 会话同步 + 远程续聊 + App 推送**（W4.1、W1.1、W1.2，细化见 [qwen-code-cli-web-app-plan.md](qwen-code-cli-web-app-plan.md) 阶段 A–B）：投入小，体验提升最直观。
+1. **coder.qwen.ai 换 Qwen Code 内核 + App Coder 入口与推送 + daemon 默认鉴权**（W1.3、W1.2、W4.1，细化见 [coder-web-app-plan.md](coder-web-app-plan.md)）：体验提升最直观，且不涉及本机代码上传。
 2. **官方代码托管 App + 托管代码审查**（W2.1、W2.2）：直接复用已有的 `/review`。
 3. **用量与成本 + 服务端策略下发**（W3.1、W3.3）：这是企业采购的前置条件。
 4. **macOS 逐命令沙箱 + 按域名控制出网**（W4.2、W4.3）。

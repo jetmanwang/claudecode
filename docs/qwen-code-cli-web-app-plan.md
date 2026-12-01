@@ -2,7 +2,9 @@
 
 编写日期：2026-12-01
 
-本文是 [qwen-code-upgrade-plan.md](qwen-code-upgrade-plan.md) 中 W1（云端与跨设备）的细化方案，按以下已确认的产品定位设计。
+> **2026-12-01 更新：本方案已搁置。** 考虑到本机代码上传的舆情风险，已决定 CLI 保持纯本地、不同步会话、不做远程控制。现行方案见 [coder-web-app-plan.md](coder-web-app-plan.md)。本文保留作参考。
+
+本文是 [qwen-code-upgrade-plan.md](qwen-code-upgrade-plan.md) 中 W1（云端与跨设备）的细化方案，按以下产品定位设计。
 
 ## 0. 产品定位
 
