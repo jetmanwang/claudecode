@@ -2,6 +2,8 @@
 
 调研日期：2026-10-27
 
+> **2026-12-01 更新**：产品定位已调整为“CLI 是主体；coder.qwen.ai 是 Qwen Code 网页版，Qwen Account 登录后可查看并继续 CLI 对话；千问 App 增加 coder 模块”。本文中网页端的功能与页面改造仍可参考，整体架构和落地顺序以 [qwen-code-cli-web-app-plan.md](qwen-code-cli-web-app-plan.md) 为准。
+
 ## 0. 资料口径（先读）
 
 - **Claude Code 网页版（claude.ai/code）**：依据 code.claude.com 官方文档（2026 年 10 月版本），功能描述可信度高。
