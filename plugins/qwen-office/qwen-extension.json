@@ -1,0 +1,14 @@
+{
+  "name": "qwen-office",
+  "version": "1.0.0",
+  "displayName": {
+    "en": "Qwen Office Suite",
+    "zh": "千问 Office 套件",
+    "zh-TW": "千問 Office 套件"
+  },
+  "description": {
+    "en": "Official skills for creating, editing and analysing Word, Excel, PowerPoint and PDF files, tuned for Chinese typography and WPS compatibility.",
+    "zh": "官方技能：创建、编辑和分析 Word、Excel、PowerPoint、PDF 文件，针对中文排版和 WPS 兼容做了优化。",
+    "zh-TW": "官方技能：建立、編輯和分析 Word、Excel、PowerPoint、PDF 檔案，針對中文排版和 WPS 相容做了最佳化。"
+  }
+}

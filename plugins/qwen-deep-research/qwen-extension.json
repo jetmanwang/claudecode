@@ -1,0 +1,14 @@
+{
+  "name": "qwen-deep-research",
+  "version": "1.0.0",
+  "displayName": {
+    "en": "Qwen Deep Research",
+    "zh": "千问深度研究",
+    "zh-TW": "千問深度研究"
+  },
+  "description": {
+    "en": "Official skill for multi-source research: parallel research subagents, primary-source verification and a cited report.",
+    "zh": "官方技能：多来源深度研究。并行子 Agent 检索，核对一手来源，产出带引用的研究报告。",
+    "zh-TW": "官方技能：多來源深度研究。平行子 Agent 檢索，核對第一手來源，產出附引用的研究報告。"
+  }
+}

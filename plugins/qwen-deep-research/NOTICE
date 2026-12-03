@@ -1,0 +1,31 @@
+Qwen Deep Research (qwen-deep-research)
+Copyright 2026 Qwen Team
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+======================================================================
+Third-party material in this package
+======================================================================
+
+Google Gemini DemoLab: deep-research skill
+  Source:  https://github.com/google-gemini/demolab
+           commit 6a5e364 (2026-11-27), skills/deep-research
+           (skill metadata: author "Google Gemini")
+  License: Apache License, Version 2.0
+           (copy in skills/deep-research/LICENSE.txt)
+
+  Changes made by Qwen Team:
+  - SKILL.md is rewritten in Chinese for Qwen Agent and its tools
+    (agent, web_search, web_fetch, todo_write, ask_user_question), with
+    a citation audit step and boundaries for medical, legal, financial
+    and personal-information topics. metadata.upstream names the source.
+  - Added references/subagent-brief.md, references/source-quality.md,
+    references/report-template.md and references/citation-styles.md
+    (including GB/T 7714-2015 reference formats).
+  - Added scripts/check_report.py (citation and report-structure audit).
+
+======================================================================
+Runtime software (not included in this package)
+======================================================================
+
+scripts/check_report.py uses only the Python 3 standard library.

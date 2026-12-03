@@ -1,0 +1,36 @@
+{
+  "name": "qwen-official",
+  "owner": {
+    "name": "Qwen Team"
+  },
+  "metadata": {
+    "description": "千问官方插件：Office 套件与深度研究。Qwen official plugins.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "qwen-office",
+      "source": "./plugins/qwen-office",
+      "description": "千问官方 Office 技能：Word、Excel、PowerPoint、PDF 的创建、编辑与分析，适配中文排版与 WPS。",
+      "version": "1.0.0",
+      "author": {
+        "name": "Qwen Team"
+      },
+      "license": "Apache-2.0",
+      "category": "productivity",
+      "keywords": ["office", "word", "excel", "powerpoint", "pdf", "文档", "表格", "幻灯片"]
+    },
+    {
+      "name": "qwen-deep-research",
+      "source": "./plugins/qwen-deep-research",
+      "description": "千问官方深度研究技能：并行子 Agent 多来源检索，核对一手来源，产出带引用的研究报告。",
+      "version": "1.0.0",
+      "author": {
+        "name": "Qwen Team"
+      },
+      "license": "Apache-2.0",
+      "category": "research",
+      "keywords": ["research", "deep-research", "report", "深度研究", "调研"]
+    }
+  ]
+}

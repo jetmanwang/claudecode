@@ -1,0 +1,10 @@
+{
+  "name": "qwen-deep-research",
+  "version": "1.0.0",
+  "description": "千问官方深度研究技能：并行子 Agent 多来源检索，核对一手来源，产出带引用的研究报告。Official multi-source research skill with cited reports.",
+  "author": {
+    "name": "Qwen Team"
+  },
+  "license": "Apache-2.0",
+  "keywords": ["research", "deep-research", "report", "citations", "深度研究", "调研", "研究报告"]
+}

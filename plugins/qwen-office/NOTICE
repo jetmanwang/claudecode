@@ -1,0 +1,62 @@
+Qwen Office Suite (qwen-office)
+Copyright 2026 Qwen Team
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+======================================================================
+Third-party material in this package
+======================================================================
+
+Anthropic Agent Skills: docx, xlsx, pptx, pdf
+  Source:  https://github.com/anthropics/skills
+           commit 6e83444 (2026-12-01), skills/docx, skills/xlsx,
+           skills/pptx and skills/pdf
+  License: Apache License, Version 2.0 (copies in skills/*/LICENSE.txt)
+
+  The scripts under skills/*/scripts/ and skills/pdf/REFERENCE.md and
+  skills/pdf/FORMS.md come from this source. The XML schema files under
+  skills/*/scripts/office/schemas/ are the Office Open XML schemas of
+  ECMA-376 / ISO/IEC 29500 and Microsoft's published extensions, as
+  distributed with this source.
+
+  Changes made by Qwen Team:
+  - Every SKILL.md is rewritten in Chinese for Qwen Agent: Qwen tool
+    names, Chinese trigger phrases, and guidance on Chinese fonts and
+    typography. metadata.upstream in each SKILL.md names its source.
+  - docx: added references/gongwen.md and references/gongwen-example.js
+    (GB/T 9704-2012 official document layout) and
+    scripts/check_cjk_fonts.py. scripts/comment.py now uses "Qwen" as the
+    default comment author.
+  - xlsx: added references/cn-finance.md (Chinese number formats, amounts
+    in Chinese capital numerals, Chinese financial statements).
+  - pptx: scripts/apply_theme.js also writes East Asian theme fonts.
+    Added scripts/check_cjk_fonts.py.
+  - pdf: added scripts/cjk_fonts.py, scripts/fill_form_cjk.py and
+    scripts/ofd.py (reading OFD files, GB/T 33190-2016). FORMS.md starts
+    with a note on filling forms with Chinese text.
+    scripts/convert_pdf_to_images.py falls back to pypdfium2 when
+    pdf2image is not installed.
+  Modified upstream files carry a "Modified by Qwen Team" or
+  "Qwen Team 补充" note. Files added by Qwen Team carry a Qwen Team
+  copyright line or are listed above.
+
+======================================================================
+Runtime software (not included in this package)
+======================================================================
+
+The skills run these programs and libraries when the runtime provides
+them. None of them is distributed in this package; each keeps its own
+license. License names are given for reference only; check each project
+before shipping it in a runtime image.
+
+  LibreOffice (MPL-2.0); Poppler utilities (GPL); pandoc (GPL-2.0+)
+  npm: docx (MIT), pptxgenjs (MIT)
+  Python: openpyxl (MIT), pandas (BSD-3-Clause), markitdown (MIT),
+    pypdf (BSD-3-Clause), pdfplumber (MIT), reportlab (BSD),
+    pypdfium2 (Apache-2.0 or BSD-3-Clause), python-pptx (MIT),
+    Pillow (MIT-CMU), lxml (BSD-3-Clause), defusedxml (PSF-2.0)
+  Optional: qpdf (Apache-2.0), pdftk (GPL-2.0), OCRmyPDF (MPL-2.0),
+    Tesseract OCR (Apache-2.0)
+
+No fonts are bundled. Documents embed whatever fonts the runtime
+provides; use fonts whose licenses allow embedding.

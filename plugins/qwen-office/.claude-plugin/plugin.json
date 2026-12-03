@@ -1,0 +1,10 @@
+{
+  "name": "qwen-office",
+  "version": "1.0.0",
+  "description": "千问官方 Office 技能：Word、Excel、PowerPoint、PDF 的创建、编辑与分析，适配中文排版与 WPS。Official skills for docx, xlsx, pptx and pdf files.",
+  "author": {
+    "name": "Qwen Team"
+  },
+  "license": "Apache-2.0",
+  "keywords": ["office", "word", "excel", "powerpoint", "pdf", "docx", "xlsx", "pptx", "ofd", "文档", "表格", "幻灯片"]
+}
